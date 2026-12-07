@@ -3,187 +3,266 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOP FLING THINGS AND PEOPLE // PEGASUS</title>
+    <title>Рейтинг Fling Things And People // XTFrance</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Левая колонка: дата актуальности + боковая HUD-панель -->
+    <aside class="side-column">
+        <div class="update-stamp" data-i18n="updateDate">Данные актуальны на Декабрь 2026</div>
+
+        <div class="side-note">
+            <div class="side-note-header">
+                <span class="module-tag" data-i18n="noticeTag">// УВЕДОМЛЕНИЕ</span>
+                <span class="side-note-title" data-i18n="noticeTitle">Заявка в рейтинг</span>
+            </div>
+            <div class="side-note-body">
+                <p class="terminal-text" id="notice-text">
+                    Если вы считаете, что можете быть в рейтинге, напишите в дискорд <span class="discord-tag">@c924</span>
+                </p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Правая боковая панель с картинкой -->
+    <aside class="right-column">
+        <div class="side-image-card">
+            <div class="side-image-header">
+                <span class="module-tag">// FTAP</span>
+            </div>
+            <div class="side-image-body">
+                <img src="https://www.softlay.com/wp-content/uploads/fling-things-and-people-script-people-anti-grab-auto-gucci-kick-1787828303-1.png" alt="Fling Things And People" class="side-image">
+            </div>
+        </div>
+    </aside>
 
     <div class="hud-container">
         
         <!-- Шапка -->
         <header class="top-bar">
             <div class="brand">
-                <span class="system-status">SYSTEM ONLINE</span>
-                <h1 class="main-title">TOP FLING THINGS AND PEOPLE</h1>
-                <div class="author-badge">by Pegasus</div>
+                <span class="system-status" data-i18n="status">Онлайн</span>
+                <h1 class="main-title">
+                    <strong class="title-primary" data-i18n="titleMain">Рейтинг</strong>
+                    <span class="title-game">Fling Things And People</span>
+                </h1>
+                <div class="author-badge">by XTFrance</div>
             </div>
-            <a href="https://discord.gg/eqPQFgsQj" target="_blank" class="discord-btn">[ JOIN DISCORD ]</a>
+
+            <div class="header-right">
+                <div class="header-actions">
+                    <div class="lang-switch" role="group" aria-label="Переключение языка">
+                        <button type="button" class="lang-btn active" data-lang="ru" onclick="setLanguage('ru')">RU</button>
+                        <span class="lang-sep">/</span>
+                        <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
+                    </div>
+                    <a href="https://discord.gg/eqPQFgsQj" target="_blank" rel="noopener noreferrer" class="discord-btn" data-i18n="discordBtn">[ Дискорд сервер ]</a>
+                    <a href="https://www.tiktok.com/@inaxxple" target="_blank" rel="noopener noreferrer" class="tiktok-btn" data-i18n="tiktokBtn">[ тик ток ]</a>
+                </div>
+                <div class="social-subnote" data-i18n="tiktokSubnote">или по нику @inaxxple</div>
+            </div>
         </header>
 
-        <!-- ЭТАЖ 1: ALL TIME TOP (15 мест) -->
+        <!-- ЭТАЖ 1: ОБЩИЙ РЕЙТИНГ (50 мест, номера 1.–50. + ранги) -->
         <section class="floor floor-1">
             <div class="hud-module main-floor">
                 <div class="module-header">
                     <div>
-                        <span class="module-tag">// GLOBAL RATING</span>
-                        <h2>ALL TIME TOP</h2>
+                        <span class="module-tag" data-i18n="globalTag">// ГЛОБАЛЬНЫЙ РЕЙТИНГ</span>
+                        <h2 data-i18n="overallTitle">Общий рейтинг</h2>
                     </div>
                     <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
                 </div>
                 <div class="module-body">
-                    <div class="player-row leader">
+                    <!-- 1 место: Legend -->
+                    <div class="player-row leader rank-legend">
+                        <span class="place-num">1.</span>
+                        <span class="rank-badge">[ Legend ]</span>
+                        <span class="player-name">—</span>
+                    </div>
+                    <!-- 2–3 места: Dominator III -->
+                    <div class="player-row rank-dom-3">
+                        <span class="place-num">2.</span>
+                        <span class="rank-badge">[ Dominator III ]</span>
+                        <span class="player-name">—</span>
+                    </div>
+                    <div class="player-row rank-dom-3">
+                        <span class="place-num">3.</span>
+                        <span class="rank-badge">[ Dominator III ]</span>
+                        <span class="player-name">—</span>
+                    </div>
+
+                    <!-- Скрытая часть: места 4–50 -->
+                    <div class="hidden-rows">
+                        <div>
+                            <!-- 4–5 места: Dominator III -->
+                            <div class="player-row rank-dom-3"><span class="place-num">4.</span><span class="rank-badge">[ Dominator III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-3"><span class="place-num">5.</span><span class="rank-badge">[ Dominator III ]</span><span class="player-name">—</span></div>
+
+                            <!-- 6–11 места: Dominator II -->
+                            <div class="player-row rank-dom-2"><span class="place-num">6.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-2"><span class="place-num">7.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-2"><span class="place-num">8.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-2"><span class="place-num">9.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-2"><span class="place-num">10.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-2"><span class="place-num">11.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">—</span></div>
+
+                            <!-- 12–19 места: Dominator I -->
+                            <div class="player-row rank-dom-1"><span class="place-num">12.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">13.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">14.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">15.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">16.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">17.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">18.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">19.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+
+                            <!-- 20–28 места: Master III -->
+                            <div class="player-row rank-master-3"><span class="place-num">20.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">21.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">22.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">23.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">24.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">25.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">26.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">27.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-3"><span class="place-num">28.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+
+                            <!-- 29–38 места: Master II -->
+                            <div class="player-row rank-master-2"><span class="place-num">29.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">30.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">31.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">32.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">33.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">34.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">35.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">36.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">37.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">38.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+
+                            <!-- 39–50 места: Master I -->
+                            <div class="player-row rank-master-1"><span class="place-num">39.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">40.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">41.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">42.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">43.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">44.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">45.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">46.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">47.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">48.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">49.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">50.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЭТАЖ 2: ЛУЧШИЕ ИГРОКИ (хвх и пвп) -->
+        <section class="floor floor-grid floor-players">
+            <!-- ЛУЧШИЕ хвх ИГРОКИ -->
+            <div class="hud-module">
+                <div class="module-header">
+                    <div>
+                        <span class="module-tag" data-i18n="soloTag">// СОЛО</span>
+                        <h2 data-i18n="hvhPlayersTitle">Лучшие хвх игроки</h2>
+                    </div>
+                    <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
+                </div>
+                <div class="module-body">
+                    <div class="player-row leader my-row">
                         <span class="slot-num">[ 01 ]</span>
-                        <span class="player-name">Player_One</span>
+                        <span class="player-name">@YATAGARASU421</span>
                     </div>
                     <div class="player-row">
                         <span class="slot-num">[ 02 ]</span>
-                        <span class="player-name">Player_Two</span>
+                        <span class="player-name">@happy_bunny12565</span>
                     </div>
-                    <div class="player-row">
-                        <span class="slot-num">[ 03 ]</span>
-                        <span class="player-name">Player_Three</span>
-                    </div>
+                    <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">@sabhirolox</span></div>
 
-                    <!-- Скрытая часть (места 4–15) -->
                     <div class="hidden-rows">
-                        <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">Player_Four</span></div>
-                        <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">Player_Five</span></div>
-                        <div class="player-row"><span class="slot-num">[ 06 ]</span><span class="player-name">Player_Six</span></div>
-                        <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">Player_Seven</span></div>
-                        <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">Player_Eight</span></div>
-                        <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">Player_Nine</span></div>
-                        <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">Player_Ten</span></div>
-                        <div class="player-row"><span class="slot-num">[ 11 ]</span><span class="player-name">Player_Eleven</span></div>
-                        <div class="player-row"><span class="slot-num">[ 12 ]</span><span class="player-name">Player_Twelve</span></div>
-                        <div class="player-row"><span class="slot-num">[ 13 ]</span><span class="player-name">Player_Thirteen</span></div>
-                        <div class="player-row"><span class="slot-num">[ 14 ]</span><span class="player-name">Player_Fourteen</span></div>
-                        <div class="player-row"><span class="slot-num">[ 15 ]</span><span class="player-name">Player_Fifteen</span></div>
+                        <div>
+                            <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">@oneshot_VITEK445</span></div>
+                            <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">@krolik162929</span></div>
+                            <div class="player-row"><span class="slot-num">[ 06 ]</span><span class="player-name">@Sx0EzzxXl_xD</span></div>
+                            <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">@YrologZiga</span></div>
+                            <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">—</span></div>
+                            <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">—</span></div>
+                            <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">@DOORS_proffi160</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ЛУЧШИЕ пвп ИГРОКИ -->
+            <div class="hud-module">
+                <div class="module-header">
+                    <div>
+                        <span class="module-tag" data-i18n="soloTag">// СОЛО</span>
+                        <h2 data-i18n="pvpPlayersTitle">Лучшие пвп игроки</h2>
+                    </div>
+                    <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
+                </div>
+                <div class="module-body">
+                    <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">@wee23329</span></div>
+                    <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">@wal3nt1nn</span></div>
+                    <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">@Sigma2013418</span></div>
+
+                    <div class="hidden-rows">
+                        <div>
+                            <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">@ayorufesa</span></div>
+                            <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">@baev776</span></div>
+                            <div class="player-row"><span class="slot-num">[ 06 ]</span><span class="player-name">@maniacterorr</span></div>
+                            <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">@zena_HAHAH</span></div>
+                            <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">@YrologZiga</span></div>
+                            <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">@fasel_44</span></div>
+                            <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">@Sofakovel1</span></div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ЭТАЖ 2: HvH Секция (По 10 мест) -->
-        <section class="floor floor-grid">
-            <!-- TOP HvH PLAYERS -->
-			<div class="hud-module">
+        <!-- ЭТАЖ 3: КЛАНЫ ВНИЗУ (заблюрены и закрыты от раскрытия) -->
+        <section class="floor floor-grid floor-clans">
+            <!-- ЛУЧШИЕ хвх КЛАНЫ -->
+            <div class="hud-module module-locked">
                 <div class="module-header">
                     <div>
-                        <span class="module-tag">// SOLO</span>
-                        <h2>TOP HvH PLAYERS</h2>
+                        <span class="module-tag" data-i18n="teamsTag">// КОМАНДЫ</span>
+                        <h2 data-i18n="hvhClansTitle">Лучшие хвх кланы</h2>
                     </div>
-                    <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
                 </div>
-                <div class="module-body">
-                    <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">HvH_Player_1</span></div>
-                    <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">HvH_Player_2</span></div>
-                    <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">HvH_Player_3</span></div>
-
-                    <div class="hidden-rows">
-                        <div class="player-row my-row">
-                            <span class="slot-num">[ 04 ]</span>
-                            <div class="player-details">
-                                <span class="player-name">Pegasus</span>
-                            </div>
-                        </div>
-                        <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">HvH_Player_5</span></div>
-                        <div class="player-row"><span class="slot-num">[ 06 ]</span><span class="player-name">HvH_Player_6</span></div>
-                        <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">HvH_Player_7</span></div>
-                        <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">HvH_Player_8</span></div>
-                        <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">HvH_Player_9</span></div>
-                        <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">HvH_Player_10</span></div>
+                <div class="module-body locked-body">
+                    <div class="blurred-slots" aria-hidden="true">
+                        <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">—</span></div>
+                    </div>
+                    <div class="locked-overlay">
+                        <span class="locked-badge" data-i18n="tempUnavailable">Временно недоступно</span>
                     </div>
                 </div>
             </div>
 
-            <!-- TOP CLANS HvH -->
-            <div class="hud-module">
+            <!-- ЛУЧШИЕ пвп КЛАНЫ -->
+            <div class="hud-module module-locked">
                 <div class="module-header">
                     <div>
-                        <span class="module-tag">// TEAMS</span>
-                        <h2>TOP CLANS HvH</h2>
-                    </div>
-                    <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
-                </div>
-                <div class="module-body">
-                    <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">Clan_HvH_1</span></div>
-                    <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">Clan_HvH_2</span></div>
-                    <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">SVD</span></div>
-
-                    <div class="hidden-rows">
-                        <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">Clan_HvH_4</span></div>
-                        <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">Clan_HvH_5</span></div>
-                        <div class="player-row"><span class="slot-num">[ 06 ]</span><span class="player-name">Clan_HvH_6</span></div>
-                        <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">Clan_HvH_7</span></div>
-                        <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">Clan_HvH_8</span></div>
-                        <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">Clan_HvH_9</span></div>
-                        <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">Clan_HvH_10</span></div>
+                        <span class="module-tag" data-i18n="teamsTag">// КОМАНДЫ</span>
+                        <h2 data-i18n="pvpClansTitle">Лучшие пвп кланы</h2>
                     </div>
                 </div>
-            </div>
-        </section>
-		<!-- ЭТАЖ 3: PvP Секция (По 10 мест) -->
-        <section class="floor floor-grid">
-            <!-- TOP CLANS PvP -->
-            <div class="hud-module">
-                <div class="module-header">
-                    <div>
-                        <span class="module-tag">// TEAMS</span>
-                        <h2>TOP CLANS PvP</h2>
+                <div class="module-body locked-body">
+                    <div class="blurred-slots" aria-hidden="true">
+                        <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">—</span></div>
                     </div>
-                    <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
-                </div>
-                <div class="module-body">
-                    <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">Clan_PvP_1</span></div>
-                    <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">Clan_PvP_2</span></div>
-                    <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">Clan_PvP_3</span></div>
-
-                    <div class="hidden-rows">
-                        <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">Clan_PvP_4</span></div>
-                        <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">Clan_PvP_5</span></div>
-                        <div class="player-row"><span class="slot-num">[ 06 ]</span><span class="player-name">Clan_PvP_6</span></div>
-                        <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">Clan_PvP_7</span></div>
-                        <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">Clan_PvP_8</span></div>
-                        <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">Clan_PvP_9</span></div>
-                        <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">Clan_PvP_10</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- TOP PvP PLAYERS -->
-            <div class="hud-module">
-                <div class="module-header">
-                    <div>
-                        <span class="module-tag">// SOLO</span>
-                        <h2>TOP PvP PLAYERS</h2>
-                    </div>
-                    <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
-                </div>
-                <div class="module-body">
-                    <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">PvP_Player_1</span></div>
-                    <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">PvP_Player_2</span></div>
-                    <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">PvP_Player_3</span></div>
-
-                    <div class="hidden-rows">
-                        <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">PvP_Player_4</span></div>
-                        <div class="player-row my-row">
-                            <span class="slot-num">[ 05 ]</span>
-                            <div class="player-details">
-                                <span class="player-name">Pegasus</span>
-                                <span class="sub-nick">(@YATAGARASU421)</span>
-                            </div>
-                        </div>
-                        <div class="player-row">
-                            <span class="slot-num">[ 06 ]</span>
-                            <div class="player-details">
-                                <span class="player-name">DUSHESS</span>
-                                <span class="sub-nick">(ник неизвестен)</span>
-                            </div>
-							</div>
-                        <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">PvP_Player_7</span></div>
-                        <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">PvP_Player_8</span></div>
-                        <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">PvP_Player_9</span></div>
-                        <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">PvP_Player_10</span></div>
+                    <div class="locked-overlay">
+                        <span class="locked-badge" data-i18n="tempUnavailable">Временно недоступно</span>
                     </div>
                 </div>
             </div>
@@ -191,12 +270,98 @@
 
     </div>
 
-    <!-- Скрипт для раскрытия списков -->
+    <!-- Скрипт раскрытия списков и переключения языка RU / EN -->
     <script>
+        const translations = {
+            ru: {
+                pageTitle: 'Рейтинг Fling Things And People // XTFrance',
+                status: 'Онлайн',
+                titleMain: 'Рейтинг',
+                discordBtn: '[ Дискорд сервер ]',
+                tiktokBtn: '[ тик ток ]',
+                tiktokSubnote: 'или по нику @inaxxple',
+                updateDate: 'Данные актуальны на Декабрь 2026',
+                noticeTag: '// УВЕДОМЛЕНИЕ',
+                noticeTitle: 'Заявка в рейтинг',
+                noticeHtml: 'Если вы считаете, что можете быть в рейтинге, напишите в дискорд <span class="discord-tag">@c924</span>',
+                globalTag: '// ГЛОБАЛЬНЫЙ РЕЙТИНГ',
+                overallTitle: 'Общий рейтинг',
+                soloTag: '// СОЛО',
+                teamsTag: '// КОМАНДЫ',
+                hvhPlayersTitle: 'Лучшие хвх игроки',
+                hvhClansTitle: 'Лучшие хвх кланы',
+                pvpClansTitle: 'Лучшие пвп кланы',
+                pvpPlayersTitle: 'Лучшие пвп игроки',
+                tempUnavailable: 'Временно недоступно',
+                expandHint: 'Раскрыть список'
+            },
+            en: {
+                pageTitle: 'Rating Fling Things And People // XTFrance',
+                status: 'Online',
+                titleMain: 'Rating',
+                discordBtn: '[ Discord Server ]',
+                tiktokBtn: '[ tiktok ]',
+                tiktokSubnote: 'or by username @inaxxple',
+                updateDate: 'Data valid as of December 2026',
+                noticeTag: '// NOTICE',
+                noticeTitle: 'Rating entry',
+                noticeHtml: 'If you think you deserve a spot in the rating, message <span class="discord-tag">@c924</span> on Discord',
+                globalTag: '// GLOBAL RATING',
+                overallTitle: 'Overall rating',
+                soloTag: '// SOLO',
+                teamsTag: '// TEAMS',
+                hvhPlayersTitle: 'Best hvh players',
+                hvhClansTitle: 'Best hvh clans',
+                pvpClansTitle: 'Best pvp clans',
+                pvpPlayersTitle: 'Best pvp players',
+                tempUnavailable: 'Temporarily unavailable',
+                expandHint: 'Expand list'
+            }
+        };
+
         function toggleModule(btn) {
             const module = btn.closest('.hud-module');
+            if (module.classList.contains('module-locked')) return;
             module.classList.toggle('expanded');
         }
+
+        function setLanguage(lang) {
+            const dict = translations[lang] || translations.ru;
+            document.documentElement.lang = lang;
+            document.title = dict.pageTitle;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.textContent = dict[key];
+                }
+            });
+
+            const noticeEl = document.getElementById('notice-text');
+            if (noticeEl) {
+                noticeEl.innerHTML = dict.noticeHtml;
+            }
+
+            document.querySelectorAll('.expand-btn').forEach(btn => {
+                btn.title = dict.expandHint;
+            });
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+            });
+
+            try {
+                localStorage.setItem('ftap_lang', lang);
+            } catch (e) {}
+        }
+
+        (function initLanguage() {
+            let savedLang = 'ru';
+            try {
+                savedLang = localStorage.getItem('ftap_lang') || 'ru';
+            } catch (e) {}
+            setLanguage(savedLang);
+        })();
     </script>
 
 </body>
