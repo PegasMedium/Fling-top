@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Рейтинг Fling Things And People // XTFrance</title>
+    <title>Рейтинг Fling Things And People // persistence</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -47,7 +47,7 @@
                     <strong class="title-primary" data-i18n="titleMain">Рейтинг</strong>
                     <span class="title-game">Fling Things And People</span>
                 </h1>
-                <div class="author-badge">by XTFrance</div>
+                <div class="author-badge">by persistence</div>
             </div>
 
             <div class="header-right">
@@ -64,13 +64,13 @@
             </div>
         </header>
 
-        <!-- ЭТАЖ 1: ОБЩИЙ РЕЙТИНГ (28 мест, номера 1.–28. + ранги) -->
+        <!-- ЭТАЖ 1: МИРОВОЙ ТОП (16 мест: Legend + Dominator III/II/I) -->
         <section class="floor floor-1">
             <div class="hud-module main-floor">
                 <div class="module-header">
                     <div>
                         <span class="module-tag" data-i18n="globalTag">// ГЛОБАЛЬНЫЙ РЕЙТИНГ</span>
-                        <h2 data-i18n="overallTitle">Общий рейтинг</h2>
+                        <h2 data-i18n="overallTitle">Мировой топ</h2>
                     </div>
                     <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
                 </div>
@@ -81,66 +81,48 @@
                         <span class="rank-badge">[ Legend ]</span>
                         <span class="player-name">—</span>
                     </div>
-                    <!-- 2–3 места: Dominator III -->
-                    <div class="player-row rank-dom-3">
+                    <!-- 2–3 места: Dominator III (выделены белым как и Legend) -->
+                    <div class="player-row leader rank-dom-3">
                         <span class="place-num">2.</span>
                         <span class="rank-badge">[ Dominator III ]</span>
                         <span class="player-name">—</span>
                     </div>
-                    <div class="player-row rank-dom-3">
+                    <div class="player-row leader rank-dom-3">
                         <span class="place-num">3.</span>
                         <span class="rank-badge">[ Dominator III ]</span>
                         <span class="player-name">—</span>
                     </div>
 
-                    <!-- Скрытая часть: места 4–28 -->
+                    <!-- Скрытая часть: места 4–16 -->
                     <div class="hidden-rows">
                         <div>
-                            <!-- 4–5 места: Dominator III (4 всего) -->
-                            <div class="player-row rank-dom-3"><span class="place-num">4.</span><span class="rank-badge">[ Dominator III ]</span><span class="player-name">—</span></div>
-                            <div class="player-row rank-dom-3"><span class="place-num">5.</span><span class="rank-badge">[ Dominator III ]</span><span class="player-name">—</span></div>
+                            <!-- 4–5 места: Dominator III (4 всего, выделены белым как и Legend) -->
+                            <div class="player-row leader rank-dom-3"><span class="place-num">4.</span><span class="rank-badge">[ Dominator III ]</span><span class="player-name">—</span></div>
+                            <div class="player-row leader rank-dom-3"><span class="place-num">5.</span><span class="rank-badge">[ Dominator III ]</span><span class="player-name">TDM_XpycaTaJLik</span></div>
 
-                            <!-- 6–9 места: Dominator II (4 всего, сокращено на 2) -->
+                            <!-- 6–9 места: Dominator II (4 всего) -->
                             <div class="player-row rank-dom-2"><span class="place-num">6.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">AM_BOGDA2</span></div>
                             <div class="player-row rank-dom-2"><span class="place-num">7.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">fartsprinklerr</span></div>
                             <div class="player-row rank-dom-2"><span class="place-num">8.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">Vavareyka</span></div>
                             <div class="player-row rank-dom-2"><span class="place-num">9.</span><span class="rank-badge">[ Dominator II ]</span><span class="player-name">YATAGARASU421</span></div>
 
-                            <!-- 10–16 места: Dominator I (7 всего, сокращено на 1) -->
-                            <div class="player-row rank-dom-1"><span class="place-num">10.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
-                            <div class="player-row rank-dom-1"><span class="place-num">11.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">—</span></div>
+                            <!-- 10–16 места: Dominator I (7 всего) -->
+                            <div class="player-row rank-dom-1"><span class="place-num">10.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">XxMioxX_RTd</span></div>
+                            <div class="player-row rank-dom-1"><span class="place-num">11.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">BESTROB7</span></div>
                             <div class="player-row rank-dom-1"><span class="place-num">12.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">Cactus_leBest</span></div>
                             <div class="player-row rank-dom-1"><span class="place-num">13.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">Lilbudddyyy562</span></div>
                             <div class="player-row rank-dom-1"><span class="place-num">14.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">Andrei_333030</span></div>
                             <div class="player-row rank-dom-1"><span class="place-num">15.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">kaki0070</span></div>
                             <div class="player-row rank-dom-1"><span class="place-num">16.</span><span class="rank-badge">[ Dominator I ]</span><span class="player-name">skywhywalker400</span></div>
-
-                            <!-- 17–19 места: Master III (3 штуки) -->
-                            <div class="player-row rank-master-3"><span class="place-num">17.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
-                            <div class="player-row rank-master-3"><span class="place-num">18.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">zx4wa1</span></div>
-                            <div class="player-row rank-master-3"><span class="place-num">19.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">fffffffr301</span></div>
-
-                            <!-- 20–23 места: Master II (4 штуки) -->
-                            <div class="player-row rank-master-2"><span class="place-num">20.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
-                            <div class="player-row rank-master-2"><span class="place-num">21.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">xiulianx94</span></div>
-                            <div class="player-row rank-master-2"><span class="place-num">22.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">I_pro9998</span></div>
-                            <div class="player-row rank-master-2"><span class="place-num">23.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">mini_bosMan</span></div>
-
-                            <!-- 24–28 места: Master I (5 штук, чтобы сохранить всех 5 игроков) -->
-                            <div class="player-row rank-master-1"><span class="place-num">24.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">Bogdanfffg123</span></div>
-                            <div class="player-row rank-master-1"><span class="place-num">25.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">CHICURBEK</span></div>
-                            <div class="player-row rank-master-1"><span class="place-num">26.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">sayxx1234567</span></div>
-                            <div class="player-row rank-master-1"><span class="place-num">27.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">ST4RTNOW_0</span></div>
-                            <div class="player-row rank-master-1"><span class="place-num">28.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">POPAPOLA_pola</span></div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ЭТАЖ 2: ЛУЧШИЕ ИГРОКИ (хвх и пвп) -->
+        <!-- ЭТАЖ 2: ХВХ ИГРОКИ И КАНДИДАТЫ (по 15 мест) -->
         <section class="floor floor-grid floor-players">
-            <!-- ЛУЧШИЕ хвх ИГРОКИ -->
+            <!-- ЛУЧШИЕ хвх ИГРОКИ (15 мест) -->
             <div class="hud-module">
                 <div class="module-header">
                     <div>
@@ -169,41 +151,57 @@
                             <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">happy_bunny12565</span></div>
                             <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">VANTO666</span></div>
                             <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">AceB0t</span></div>
+                            <div class="player-row"><span class="slot-num">[ 11 ]</span><span class="player-name">—</span></div>
+                            <div class="player-row"><span class="slot-num">[ 12 ]</span><span class="player-name">—</span></div>
+                            <div class="player-row"><span class="slot-num">[ 13 ]</span><span class="player-name">—</span></div>
+                            <div class="player-row"><span class="slot-num">[ 14 ]</span><span class="player-name">—</span></div>
+                            <div class="player-row"><span class="slot-num">[ 15 ]</span><span class="player-name">—</span></div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- ЛУЧШИЕ пвп ИГРОКИ -->
+            <!-- КАНДИДАТЫ (15 мест: Master III / II / I, к каждому +1 слот) -->
             <div class="hud-module">
                 <div class="module-header">
                     <div>
-                        <span class="module-tag" data-i18n="soloTag">// СОЛО</span>
-                        <h2 data-i18n="pvpPlayersTitle">Лучшие пвп игроки</h2>
+                        <span class="module-tag" data-i18n="candidatesTag">// РЕЗЕРВ</span>
+                        <h2 data-i18n="candidatesTitle">Кандидаты</h2>
                     </div>
                     <button class="expand-btn" onclick="toggleModule(this)" title="Раскрыть список">▼</button>
                 </div>
                 <div class="module-body">
-                    <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">wee23329</span></div>
-                    <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">wal3nt1nn</span></div>
-                    <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">Sigma2013418</span></div>
+                    <!-- 1–3 места: Master III -->
+                    <div class="player-row rank-master-3"><span class="place-num">1.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                    <div class="player-row rank-master-3"><span class="place-num">2.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">—</span></div>
+                    <div class="player-row rank-master-3"><span class="place-num">3.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">zx4wa1</span></div>
 
                     <div class="hidden-rows">
                         <div>
-                            <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">ayorufesa</span></div>
-                            <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">baev776</span></div>
-                            <div class="player-row"><span class="slot-num">[ 06 ]</span><span class="player-name">maniacterorr</span></div>
-                            <div class="player-row"><span class="slot-num">[ 07 ]</span><span class="player-name">zena_HAHAH</span></div>
-                            <div class="player-row"><span class="slot-num">[ 08 ]</span><span class="player-name">YrologZiga</span></div>
-                            <div class="player-row"><span class="slot-num">[ 09 ]</span><span class="player-name">fasel_44</span></div>
-                            <div class="player-row"><span class="slot-num">[ 10 ]</span><span class="player-name">Sofakovel1</span></div>
+                            <!-- 4 место: Master III (4 всего) -->
+                            <div class="player-row rank-master-3"><span class="place-num">4.</span><span class="rank-badge">[ Master III ]</span><span class="player-name">fffffffr301</span></div>
+
+                            <!-- 5–9 места: Master II (5 всего) -->
+                            <div class="player-row rank-master-2"><span class="place-num">5.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">6.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">7.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">xiulianx94</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">8.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">I_pro9998</span></div>
+                            <div class="player-row rank-master-2"><span class="place-num">9.</span><span class="rank-badge">[ Master II ]</span><span class="player-name">mini_bosMan</span></div>
+
+                            <!-- 10–15 места: Master I (6 всего) -->
+                            <div class="player-row rank-master-1"><span class="place-num">10.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">—</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">11.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">Bogdanfffg123</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">12.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">CHICURBEK</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">13.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">sayxx1234567</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">14.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">ST4RTNOW_0</span></div>
+                            <div class="player-row rank-master-1"><span class="place-num">15.</span><span class="rank-badge">[ Master I ]</span><span class="player-name">POPAPOLA_pola</span></div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ЭТАЖ 3: КЛАНЫ ВНИЗУ (заблюрены и закрыты от раскрытия) -->
+        <!-- ЭТАЖ 3: КЛАНЫ ВНИЗУ (заблюрены и закрыты от раскрытия, по 5 слотов) -->
         <section class="floor floor-grid floor-clans">
             <!-- ЛУЧШИЕ хвх КЛАНЫ -->
             <div class="hud-module module-locked">
@@ -218,6 +216,8 @@
                         <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">—</span></div>
                         <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">—</span></div>
                         <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">—</span></div>
                     </div>
                     <div class="locked-overlay">
                         <span class="locked-badge" data-i18n="tempUnavailable">Временно недоступно</span>
@@ -238,6 +238,8 @@
                         <div class="player-row leader"><span class="slot-num">[ 01 ]</span><span class="player-name">—</span></div>
                         <div class="player-row"><span class="slot-num">[ 02 ]</span><span class="player-name">—</span></div>
                         <div class="player-row"><span class="slot-num">[ 03 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 04 ]</span><span class="player-name">—</span></div>
+                        <div class="player-row"><span class="slot-num">[ 05 ]</span><span class="player-name">—</span></div>
                     </div>
                     <div class="locked-overlay">
                         <span class="locked-badge" data-i18n="tempUnavailable">Временно недоступно</span>
@@ -252,7 +254,7 @@
     <script>
         const translations = {
             ru: {
-                pageTitle: 'Рейтинг Fling Things And People // XTFrance',
+                pageTitle: 'Рейтинг Fling Things And People // persistence',
                 status: 'Онлайн',
                 titleMain: 'Рейтинг',
                 discordBtn: '[ Дискорд сервер ]',
@@ -263,18 +265,19 @@
                 noticeTitle: 'Заявка в рейтинг',
                 noticeHtml: 'Если вы считаете, что можете быть в рейтинге, напишите в дискорд <span class="discord-tag">@c924</span>',
                 globalTag: '// ГЛОБАЛЬНЫЙ РЕЙТИНГ',
-                overallTitle: 'Общий рейтинг',
+                overallTitle: 'Мировой топ',
                 soloTag: '// СОЛО',
+                candidatesTag: '// РЕЗЕРВ',
                 teamsTag: '// КОМАНДЫ',
                 hvhPlayersTitle: 'Лучшие хвх игроки',
+                candidatesTitle: 'Кандидаты',
                 hvhClansTitle: 'Лучшие хвх кланы',
                 pvpClansTitle: 'Лучшие пвп кланы',
-                pvpPlayersTitle: 'Лучшие пвп игроки',
                 tempUnavailable: 'Временно недоступно',
                 expandHint: 'Раскрыть список'
             },
             en: {
-                pageTitle: 'Rating Fling Things And People // XTFrance',
+                pageTitle: 'Rating Fling Things And People // persistence',
                 status: 'Online',
                 titleMain: 'Rating',
                 discordBtn: '[ Discord Server ]',
@@ -285,13 +288,14 @@
                 noticeTitle: 'Rating entry',
                 noticeHtml: 'If you think you deserve a spot in the rating, message <span class="discord-tag">@c924</span> on Discord',
                 globalTag: '// GLOBAL RATING',
-                overallTitle: 'Overall rating',
+                overallTitle: 'Global top',
                 soloTag: '// SOLO',
+                candidatesTag: '// RESERVE',
                 teamsTag: '// TEAMS',
                 hvhPlayersTitle: 'Best hvh players',
+                candidatesTitle: 'Candidates',
                 hvhClansTitle: 'Best hvh clans',
                 pvpClansTitle: 'Best pvp clans',
-                pvpPlayersTitle: 'Best pvp players',
                 tempUnavailable: 'Temporarily unavailable',
                 expandHint: 'Expand list'
             }
